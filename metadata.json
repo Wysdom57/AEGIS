@@ -1,0 +1,6 @@
+{
+  "name": "AEGIS Personal AI Assistant",
+  "description": "Tony Stark-inspired AEGIS personal AI assistant with crimson HUD graphics, natural language task scheduling, calendar sync, alarms, biometric security lock, and Gemini AI integration.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
